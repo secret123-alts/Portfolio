@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Student Portfolio</title>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family: "Times New Roman", serif;
+        }
+
+        body{
+            background:#ffd6e7;
+            color:black;
+        }
+
+        html{
+            scroll-behavior:smooth;
+        }
+
+        /* NAVIGATION */
+        nav{
+            width:100%;
+            background:#ffc0cb;
+            padding:15px;
+            position:sticky;
+            top:0;
+            z-index:100;
+            text-align:center;
+            box-shadow:0 2px 5px rgba(0,0,0,0.2);
+        }
+
+        nav a{
+            text-decoration:none;
+            color:black;
+            background:skyblue;
+            padding:10px 18px;
+            margin:5px;
+            border-radius:20px;
+            display:inline-block;
+            font-weight:bold;
+            transition:0.3s;
+        }
+
+        nav a:hover{
+            background:white;
+            transform:scale(1.05);
+        }
+
+        /* SECTION */
+        section{
+            min-height:100vh;
+            padding:50px;
+        }
+
+        /* HOME */
+        .home{
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            gap:40px;
+        }
+
+        .home img{
+            width:300px;
+            height:300px;
+            border-radius:50%;
+            border:8px solid skyblue;
+            object-fit:cover;
+            background:white;
+        }
+
+        .home-text h1{
+            font-size:55px;
+            margin-bottom:20px;
+        }
+
+        .home-text p{
+            font-size:22px;
+            line-height:1.8;
+        }
+
+        .btn{
+            margin-top:20px;
+            display:inline-block;
+            background:skyblue;
+            color:black;
+            padding:12px 25px;
+            border-radius:25px;
+            text-decoration:none;
+            font-weight:bold;
+        }
+
+        /* ABOUT */
+        .about{
+            background:#ffe4ef;
+            border-radius:20px;
+            padding:40px;
+        }
+
+        .about h2{
+            text-align:center;
+            font-size:40px;
+            margin-bottom:30px;
+        }
+
+        .about-content{
+            display:flex;
+            align-items:center;
+            gap:40px;
+        }
+
+        .about-content img{
+            width:250px;
+            border-radius:20px;
+            border:5px solid skyblue;
+        }
+
+        .about-content p{
+            font-size:22px;
+            line-height:2;
+        }
+
+        /* CARDS */
+        .cards{
+            display:grid;
+            grid-template-columns:repeat(3,1fr);
+            gap:20px;
+            margin-top:30px;
+        }
+
+        .card{
+            background:white;
+            padding:25px;
+            border-radius:20px;
+            box-shadow:0 4px 10px rgba(0,0,0,0.1);
+            text-align:center;
+        }
+
+        .card h3{
+            margin-bottom:15px;
+            background:skyblue;
+            display:inline-block;
+            padding:8px 20px;
+            border-radius:20px;
+        }
+
+        .card p{
+            line-height:1.8;
+        }
+
+        /* MEMORIES */
+        .gallery{
+            display:flex;
+            justify-content:center;
+            gap:20px;
+            margin-top:30px;
+            flex-wrap:wrap;
+        }
+
+        .gallery img{
+            width:250px;
+            height:180px;
+            object-fit:cover;
+            border-radius:20px;
+            border:5px solid skyblue;
+        }
+
+        /* CONTACT */
+        .contact{
+            background:#ffe4ef;
+            border-radius:20px;
+            text-align:center;
+            padding:40px;
+        }
+
+        .contact h2{
+            margin-bottom:20px;
+            font-size:40px;
+        }
+
+        .contact p{
+            font-size:22px;
+            margin:15px 0;
+        }
+
+        footer{
+            text-align:center;
+            padding:20px;
+            background:#ffc0cb;
+            font-weight:bold;
+        }
+
+        /* RESPONSIVE */
+        @media(max-width:900px){
+
+            .home{
+                flex-direction:column;
+                text-align:center;
+            }
+
+            .about-content{
+                flex-direction:column;
+                text-align:center;
+            }
+
+            .cards{
+                grid-template-columns:1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- NAVIGATION -->
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#favorites">Favorites</a>
+        <a href="#memories">Memories</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <!-- HOME -->
+    <section id="home" class="home">
+
+        <img src="https://via.placeholder.com/300" alt="Profile">
+
+        <div class="home-text">
+            <h1>Hi Dear!</h1>
+
+            <p>
+                Welcome to my Student Portfolio Website. <br>
+                I am <b>Roxanne J. Rendon</b>. <br>
+                This website shows my skills, hobbies,
+                favorites, goals, and memories.
+            </p>
+
+            <a href="#about" class="btn">Know More About Me</a>
+        </div>
+
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about">
+
+        <div class="about">
+
+            <h2>About Me</h2>
+
+            <div class="about-content">
+
+                <img src="https://via.placeholder.com/250" alt="About Me">
+
+                <p>
+                    Hi! I am Roxanne J. Rendon, a BSIT student.
+                    I love learning about technology and coding.
+                    I enjoy designing simple websites and improving
+                    my programming skills every day.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills">
+
+        <h2 style="text-align:center; font-size:40px;">My Skills</h2>
+
+        <div class="cards">
+
+            <div class="card">
+                <h3>Skills</h3>
+                <p>
+                    HTML <br>
+                    CSS <br>
+                    Java <br>
+                    Basic Programming
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Hobbies</h3>
+                <p>
+                    Listening to Music <br>
+                    Watching Movies <br>
+                    Dancing <br>
+                    Playing Games
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Favorite Music</h3>
+                <p>
+                    Pop Music <br>
+                    K-pop <br>
+                    OPM <br>
+                    Chill Songs
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- FAVORITES -->
+    <section id="favorites">
+
+        <h2 style="text-align:center; font-size:40px;">More About Me</h2>
+
+        <div class="cards">
+
+            <div class="card">
+                <h3>Awards</h3>
+                <p>
+                    Best in ICT <br>
+                    Academic Achiever <br>
+                    Leadership Award
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Things I Don't Like</h3>
+                <p>
+                    Negativity <br>
+                    Dishonesty <br>
+                    Laziness
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Goals</h3>
+                <p>
+                    Finish College <br>
+                    Become Successful <br>
+                    Help My Family
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- MEMORIES -->
+    <section id="memories">
+
+        <h2 style="text-align:center; font-size:40px;">Memories</h2>
+
+        <div class="gallery">
+
+            <img src="https://via.placeholder.com/250x180" alt="">
+            <img src="https://via.placeholder.com/250x180" alt="">
+            <img src="https://via.placeholder.com/250x180" alt="">
+
+        </div>
+
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact">
+
+        <div class="contact">
+
+            <h2>Contact Me</h2>
+
+            <p><b>Facebook:</b> Roxanne Rendon</p>
+            <p><b>Instagram:</b> @its_runstay</p>
+            <p><b>Email:</b> rendon@gmail.com</p>
+
+        </div>
+
+    </section>
+
+    <footer>
+        © 2026 Student Portfolio | BSIT Student
+    </footer>
+
+</body>
+</html>
+
+
+
